@@ -1,0 +1,46 @@
+                                                                                                          
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Draw & Guess Multiplayer</title>
+  <link rel="stylesheet" href="guess.css">
+</head>
+<body>
+
+<h1>Draw & Guess Multiplayer</h1>
+<a href="index.html">
+  <button>Home</button>
+</a>
+
+<h2 id="roundText"></h2>
+<h3 id="roleText"></h3>
+
+<div id="tools">
+  <input type="color" id="colorPicker" value="#ff0000">
+  <button id="eraserBtn">Eraser</button>
+</div>
+
+<canvas id="canvas" width="420" height="420"></canvas>
+
+<div id="guessSection">
+  <input id="guessInput" placeholder="Type your guess here">
+  <button id="submitGuess">Submit Guess</button>
+</div>
+
+<div id="confirmSection">
+  <p id="guessText"></p>
+  <button id="yesBtn">YES</button>
+  <button id="noBtn">NO</button>
+</div>
+
+<p id="message"></p>
+
+<div id="scores">
+  <p id="score1">Player 1: 0</p>
+  <p id="score2">Player 2: 0</p>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="guess.js"></script>
+</body>
+</html>

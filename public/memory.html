@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pixel Memory</title>
+  <link rel="stylesheet" href="memory.css">
+</head>
+<body>
+
+<h1>Pixel Memory</h1>
+
+<div class="top-bar">
+  <span id="lives">❤️❤️❤️</span>
+  <span id="score">Score: 0</span>
+</div>
+
+<select id="difficulty">
+  <option value="easy">Easy</option>
+  <option value="medium">Medium</option>
+  <option value="hard">Hard</option>
+</select>
+
+<canvas id="board"></canvas>
+
+<p id="message">Memorize the highlighted pixels!</p>
+
+<div class="controls">
+  <button id="retryBtn">Try Again</button>
+  <a href="index.html"><button>Home</button></a>
+</div>
+
+<script src="memory.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reaction Time Game</title>
+  <link rel="stylesheet" href="reaction.css">
+</head>
+<body>
+
+<h1>Reaction Time Game</h1>
+
+<div class="top-bar">
+  <span id="lives">❤️❤️❤️</span>
+  <span id="score">Score: 0</span>
+</div>
+
+<select id="difficulty">
+  <option value="easy">Easy</option>
+  <option value="medium">Medium</option>
+  <option value="hard">Hard</option>
+</select>
+
+<canvas id="board"></canvas>
+
+<p id="message">Click the highlighted pixel as fast as you can!</p>
+
+<div class="controls">
+  <button id="retryBtn">Try Again</button>
+  <a href="index.html"><button>Home</button></a>
+</div>
+
+<script src="reaction.js"></script>
+</body>
+</html>

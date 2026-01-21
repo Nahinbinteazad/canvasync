@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Canvas Sync Multiplayer</title>
+  <link rel="stylesheet" href="multi.css">
+</head>
+<body>
+
+<h1>Pixel Match Game - Multiplayer</h1>
+
+<h2 id="timer">Time: 120</h2>
+
+<div>
+  <button id="startBtn">Start / Restart</button>
+  <button id="finishBtn">Finish Game</button>
+ <a href="index.html">
+    <button>Home</button>
+  </a>
+</div>
+
+<h2 id="result"></h2>
+
+<!-- Target -->
+<div class="target-row">
+  <div>
+    <h3>Target</h3>
+    <canvas id="targetCanvas"></canvas>
+  </div>
+</div>
+
+<!-- Players -->
+<div class="players-row">
+  <!-- Player 1 -->
+  <div class="player">
+    <h3>Player 1</h3>
+    <div class="controls">
+      <input type="color" id="color1" value="#ff0000">
+      <select id="brush1">
+        <option value="1">1x1</option>
+        <option value="2">2x2</option>
+        <option value="3">3x3</option>
+        <option value="4">4x4</option>
+        <option value="5">5x5</option>
+      </select>
+      <button id="eraser1">Eraser</button>
+    </div>
+    <canvas id="board1"></canvas>
+    <p id="score1">Score: 0</p>
+  </div>
+
+  <!-- Player 2 -->
+  <div class="player">
+    <h3>Player 2</h3>
+    <div class="controls">
+      <input type="color" id="color2" value="#0000ff">
+      <select id="brush2">
+        <option value="1">1x1</option>
+        <option value="2">2x2</option>
+        <option value="3">3x3</option>
+        <option value="4">4x4</option>
+        <option value="5">5x5</option>
+      </select>
+      <button id="eraser2">Eraser</button>
+    </div>
+    <canvas id="board2"></canvas>
+    <p id="score2">Score: 0</p>
+  </div>
+</div>
+
+<!-- Extra info / instructions -->
+<div class="instructions">
+  <p>Use the color picker to paint the pixels. Select brush size for bigger strokes. Press Eraser to remove pixels. Match the target design before time runs out!</p>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Canvas Sync - Single Player</title>
+  <link rel="stylesheet" href="single.css">
+</head>
+<body>
+
+<h1>Single Player Pixel Match</h1>
+
+<h2 id="timer">Time: 120</h2>
+
+<div class="row">
+  <div>
+    <h3>Target</h3>
+    <canvas id="targetCanvas"></canvas>
+  </div>
+
+  <div>
+    <h3>Your Board</h3>
+
+    <div>
+      <label>Color:</label>
+      <input type="color" id="colorPicker" value="#ff0000">
+
+      <label>Brush:</label>
+      <select id="brushSize">
+        <option value="1">1x1</option>
+        <option value="2">2x2</option>
+        <option value="3">3x3</option>
+      </select>
+
+      <button id="eraserBtn">Eraser</button>
+    </div>
+
+    <canvas id="playerCanvas"></canvas>
+  </div>
+</div>
+
+<div>
+  <button id="restartBtn">Restart (New Design)</button>
+  <button id="checkBtn">Check Result</button>
+ <a href="index.html">
+    <button>Home</button>
+  </a>
+</div>
+
+<p id="message"></p>
+
+<script src="single.js"></script>
+</body>
+</html>

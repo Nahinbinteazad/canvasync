@@ -1,0 +1,135 @@
+/* BODY */
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADINGS */
+h1 {
+  font-size: 48px;
+  margin: 20px 0;
+  text-shadow: 2px 2px 10px #00ffff;
+  animation: fadeInDown 1s ease;
+}
+
+h2, h3 {
+  margin: 10px 0;
+  animation: fadeInUp 1s ease;
+}
+
+/* CANVAS */
+canvas {
+  background: #111;
+  border: 4px solid #00ffff;
+  border-radius: 12px;
+  margin: 20px auto;
+  display: block;
+  cursor: crosshair;
+  box-shadow: 0 0 20px #00ffff;
+  transition: all 0.3s ease;
+  animation: fadeInCanvas 1s ease;
+}
+
+canvas:hover {
+  box-shadow: 0 0 40px #00ffffaa;
+}
+
+/* TOOLS */
+#tools {
+  margin-bottom: 15px;
+  animation: fadeInUp 1s ease;
+}
+
+input[type="color"] {
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00ffff50;
+  transition: all 0.3s ease;
+}
+
+input[type="color"]:hover {
+  box-shadow: 0 0 20px #00ffffaa;
+}
+
+/* GUESS & CONFIRM SECTION */
+#guessSection,
+#confirmSection {
+  margin-top: 15px;
+  animation: fadeInUp 1s ease;
+}
+
+#confirmSection {
+  display: none;
+}
+
+input[type="text"] {
+  padding: 8px;
+  width: 220px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  box-shadow: 0 0 10px #00ffff50;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  box-shadow: 0 0 20px #00ffffaa;
+}
+
+/* BUTTONS */
+button {
+  padding: 8px 18px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  font-size: 16px;
+  background: linear-gradient(45deg, #00ffff, #00bfff);
+  color: #111;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px #00ffff50;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00ffffaa;
+}
+
+/* MESSAGE */
+#message {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 18px;
+  animation: fadeInUp 1s ease;
+}
+
+/* SCORES */
+#scores {
+  margin-top: 15px;
+  font-size: 18px;
+  animation: fadeInUp 1s ease;
+}
+
+/* ANIMATIONS */
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInCanvas {
+  0% { opacity: 0; transform: scale(0.9); }
+  100% { opacity: 1; transform: scale(1); }
+}
